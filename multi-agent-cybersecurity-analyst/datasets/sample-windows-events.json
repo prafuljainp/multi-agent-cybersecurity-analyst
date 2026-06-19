@@ -1,0 +1,20 @@
+[
+  {
+    "TimeCreated": "2026-06-15T11:04:12Z",
+    "ProviderName": "Microsoft-Windows-Security-Auditing",
+    "EventId": 4625,
+    "Computer": "WIN-DC-01",
+    "TargetUserName": "maria",
+    "IpAddress": "198.51.100.77",
+    "Message": "An account failed to log on."
+  },
+  {
+    "TimeCreated": "2026-06-15T11:05:39Z",
+    "ProviderName": "Microsoft-Windows-Security-Auditing",
+    "EventId": 4672,
+    "Computer": "WIN-DC-01",
+    "TargetUserName": "maria",
+    "IpAddress": "198.51.100.77",
+    "Message": "Special privileges assigned to new logon."
+  }
+]

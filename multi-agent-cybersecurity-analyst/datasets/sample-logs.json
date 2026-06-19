@@ -1,0 +1,35 @@
+[
+  {
+    "timestamp": "2026-06-15T08:10:21Z",
+    "source": "vpn-gateway-01",
+    "event_type": "failed_login",
+    "username": "jdoe",
+    "src_ip": "203.0.113.44",
+    "message": "Failed VPN login for jdoe from 203.0.113.44"
+  },
+  {
+    "timestamp": "2026-06-15T08:11:02Z",
+    "source": "vpn-gateway-01",
+    "event_type": "failed_login",
+    "username": "jdoe",
+    "src_ip": "203.0.113.44",
+    "message": "Failed VPN login for jdoe from 203.0.113.44"
+  },
+  {
+    "timestamp": "2026-06-15T08:15:44Z",
+    "source": "domain-controller-02",
+    "event_type": "privilege_escalation",
+    "username": "jdoe",
+    "src_ip": "203.0.113.44",
+    "message": "User jdoe added to Domain Admins"
+  },
+  {
+    "timestamp": "2026-06-15T08:22:11Z",
+    "source": "fileserver-07",
+    "event_type": "data_exfiltration",
+    "username": "jdoe",
+    "dest_domain": "dropbox-sync.example.net",
+    "bytes_out": 734003200,
+    "message": "Large outbound transfer to dropbox-sync.example.net"
+  }
+]

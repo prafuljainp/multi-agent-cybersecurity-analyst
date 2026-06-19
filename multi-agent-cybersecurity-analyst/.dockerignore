@@ -1,0 +1,15 @@
+.git
+.github
+.env
+**/node_modules
+**/dist
+**/target
+**/.venv
+**/__pycache__
+**/.pytest_cache
+**/*.pyc
+**/*.log
+postgres-data
+qdrant-data
+elasticsearch-data
+ollama-data

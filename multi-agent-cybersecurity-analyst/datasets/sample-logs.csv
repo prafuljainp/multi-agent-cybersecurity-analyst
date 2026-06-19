@@ -1,0 +1,4 @@
+timestamp,source,event_type,username,src_ip,dest_domain,message
+2026-06-15T09:02:11Z,firewall-01,blocked_connection,svc-backup,198.51.100.23,,Blocked inbound connection from 198.51.100.23
+2026-06-15T09:03:15Z,edr-04,malware_detected,asmith,198.51.100.23,,Detected suspicious hash 44d88612fea8a8f36de82e1278abb02f
+2026-06-15T09:04:40Z,proxy-02,command_and_control,asmith,198.51.100.23,evil-c2.example.org,Outbound request to evil-c2.example.org
